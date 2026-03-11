@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "1046109744646",
+    "project_id": "guidancemate-ai",
+    "storage_bucket": "guidancemate-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1046109744646:android:94ffc8efa95e14f78f5d87",
+        "android_client_info": {
+          "package_name": "com.guidancemate.guidance_mate"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1046109744646-j4r7ue3vjggil1f0etlqdc022o86v7rt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLpFpOufnQwOlm8aBh3jUyf2DGJhwbTXw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1046109744646-j4r7ue3vjggil1f0etlqdc022o86v7rt.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1046109744646-s0o2kan6ecn1bpbjpq9qq9l3kidv6l2o.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.guidancemate.guidanceMate"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1046109744646:android:42c00d61b9d8bf408f5d87",
+        "android_client_info": {
+          "package_name": "com.innovatirx.guidancemate.guidancemate"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1046109744646-j4r7ue3vjggil1f0etlqdc022o86v7rt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLpFpOufnQwOlm8aBh3jUyf2DGJhwbTXw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1046109744646-j4r7ue3vjggil1f0etlqdc022o86v7rt.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1046109744646-s0o2kan6ecn1bpbjpq9qq9l3kidv6l2o.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.guidancemate.guidanceMate"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
